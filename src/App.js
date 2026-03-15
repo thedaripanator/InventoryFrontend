@@ -5,6 +5,8 @@ import Topbar from './components/Topbar';
 import Dashboard from './pages/Dashboard';
 import Categories from './pages/Categories';
 import Products from './pages/Products';
+import Billing from './pages/Billing';
+import Bills from "./pages/Bills";
 
 function App() {
   return (
@@ -19,6 +21,8 @@ function App() {
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/categories" element={<Categories />} />
               <Route path="/products" element={<Products />} />
+               <Route path="/billing" element={<Billing />} />
+               <Route path="/bills" element={<Bills />} />
             </Routes>
           </div>
         </div>

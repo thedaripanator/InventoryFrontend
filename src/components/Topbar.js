@@ -5,6 +5,7 @@ const titles = {
   '/dashboard':  { title: 'Dashboard',           sub: 'Overview of your inventory' },
   '/categories': { title: 'Category Management', sub: 'Organise product categories' },
   '/products':   { title: 'Product Management',  sub: 'Manage your product catalogue' },
+  '/billing':    { title: 'Billing System',      sub: 'Create customer bills and manage sales' },
 };
 
 export default function Topbar() {
