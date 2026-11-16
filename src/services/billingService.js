@@ -1,3 +1,4 @@
+
 import axios from "axios";
 
 const API = "http://localhost:8081/billing";
@@ -10,7 +11,9 @@ const getAllBills = () => {
   return axios.get(`${API}/allbills`);
 };
 
-export default {
+const billingService = {
   createBill,
   getAllBills
 };
+
+export default billingService;
