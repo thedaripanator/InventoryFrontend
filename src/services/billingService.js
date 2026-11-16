@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API = "http://localhost:8081/billing";
+const API = "https://inventorybackend-09du.onrender.com/billing";
 
 const createBill = (data) => {
   return axios.post(`${API}/create`, data);
